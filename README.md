@@ -11,7 +11,6 @@
 ## Csapattagok és szerepkörök
 - **[Név 1]:** [szerep, pl. hálózati architektúra, routing/NAT]
 - **[Név 2]:** [szerep, pl. szerverszolgáltatások, biztonság, tűzfal]
-- **[Név 3]:** [szerep, pl. címzési terv, tesztelés, dokumentáció]
 
 ## A repó felépítése
 - `halozat/` – Packet Tracer fájlok, topológiatervek, címzési terv és eszközkonfigurációk (`running-config`).
